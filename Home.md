@@ -4,7 +4,7 @@
 
 ![screencast](screencast.gif)
 
-## Makefiles
+## Makefile options
 
 ```shell
 $ basename $(pwd)
